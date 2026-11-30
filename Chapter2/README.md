@@ -39,3 +39,5 @@ UV Absorption lines, from Figure 2 in [Spitzer & Fitzpatrick 1993, ApJ, 409, 299
 ## Revision History
 
  * 2021 Jan 18, first version in advance of publication [rwp/osu]
+ * 2026 Nov 30, scipy.integrate.simps() --> simpson() in Figure 2.7 notebook [rwp/osu]
+ 
