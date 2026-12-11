@@ -21,8 +21,7 @@ and new explorations rather than being frozen into print.
 
 ## Software Requirements
 
-All notebooks were developed in Python 3.  We have verified these notebooks
-using the `Anaconda` and [miniforge3](https://conda-forge.org/) distributions.  Original development
+All notebooks were developed in Python 3.  We have verified these notebooks using the `Anaconda` and [miniforge3](https://conda-forge.org/) distributions.  Original development
 was on `Anaconda`, but we migrated to `miniforge3` with later books in the series.
 
 Required Python packages are `numpy`, `scipy`, `pandas`, `matplotlib`, `pathlib`, and `astropy`.
