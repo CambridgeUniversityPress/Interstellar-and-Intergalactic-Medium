@@ -98,7 +98,7 @@ foster broader use of the notebooks and their data by teachers and students.
 
 ### Generative AI Statement
 
-The source code, logic, and documentation in these notebooks were
-created by the author without use of Generative AI tools, large-language 
-models, or AI code assistants.
+The source code, logic, and documentation in these notebooks were created by the authors without
+the use of Generative AI tools, large language models, or AI coding assistants to write,
+review, or apply corrections.
 
