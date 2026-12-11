@@ -1,6 +1,6 @@
 # *Interstellar and Intergalactic Medium*
 
-Jupyter notebooks, python code, and selected data files and sources for the figures from Ryden &amp; Pogge, 
+Jupyter notebooks, python code, and selected data files and sources for the figures from Ryden and Pogge, 
 [*Interstellar and Intergalactic Medium*](https://www.cambridge.org/highereducation/books/interstellar-and-intergalactic-medium/A647BECF975E19E86F7F88F7BB103AA7).
 
 [!["ISM/IGM Cover"](Misc/ISMIGM_Cover_512.png?raw=true "Interstellar and Intergalactic Medium")](https://www.cambridge.org/highereducation/books/interstellar-and-intergalactic-medium/A647BECF975E19E86F7F88F7BB103AA7)
@@ -22,9 +22,8 @@ and new explorations rather than being frozen into print.
 ## Software Requirements
 
 All notebooks were developed in Python 3.  We have verified these notebooks
-using the `Anaconda` and `miniforge3` distributions.  Original development
-was on `Anaconda`, but migrated to `miniforge3` with later books in the 
-series.
+using the `Anaconda` and `[miniforge3](https://conda-forge.org/)` distributions.  Original development
+was on `Anaconda`, but we migrated to `miniforge3` with later books in the series.
 
 Required Python packages are `numpy`, `scipy`, `pandas`, `matplotlib`, `pathlib`, and `astropy`.
 
